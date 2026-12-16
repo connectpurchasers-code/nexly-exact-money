@@ -47,6 +47,11 @@ This is a new public repo, published December 2026. It has no download, dependen
 
 It does not include the CRM itself, its database, sample customer data, or any credentials. The CRM remains a separate commercial product.
 
+## Nexly CRM links
+
+- Nexly Growth CRM public demo: https://muse.ai/s/nexly-crm-public-demo-xnn6xkyxmxugghxz/dF4PezSF9MRiU9YIed9Wm3GNY03LwXbWYX5PrunP4Gs
+- Nexly brand website, listing all CRMs including Growth and Property Management: https://muse.ai/s/nexly-all-crms-oi6xlte9d8wxs/gg0PY2H22kUjbspn_Jrie0vYlxdNVbVTS7slZdY3_HA
+
 ## Test
 
 ```sh
