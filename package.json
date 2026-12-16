@@ -1,0 +1,1 @@
+{"description":"Exact-decimal money and FX math in TypeScript — integer cents, integer micro rates, BigInt rationals, round half-up once at the end.","keywords":["money","fx","currency","exact-decimal","bigint","crm"],"license":"MIT","main":"src/money.ts","name":"nexly-exact-money","scripts":{"test":"bun test"},"type":"module","version":"1.0.0"}
